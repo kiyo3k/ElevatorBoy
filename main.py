@@ -383,13 +383,14 @@ def callback(data, addr, ctrl):
     else:
         last_code = data
         print(data) # キーデータに対応する文字列を表示します
-        if data == 64 or data == 0x12 or data ==10: 
+        if data == 64: 
             servo_move('ON')       
         else:
             servo_move('OFF')       
         
 
 ir = NEC_8(Pin(0, Pin.IN), callback)
+
 
 def main():
 

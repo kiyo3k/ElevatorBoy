@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Fritzing (https://fritzing.org/) -->
+
+<svg
+   height="1.62003in"
+   version="1.2"
+   viewBox="0 0 72 116.642"
+   width="1in"
+   x="0in"
+   y="0in"
+   id="svg27"
+   sodipodi:docname="DS1302_schematic.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs27" />
+  <sodipodi:namedview
+     id="namedview27"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="in"
+     inkscape:zoom="5.188947"
+     inkscape:cx="47.986615"
+     inkscape:cy="77.761442"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g27" />
+  <g
+     partID="855634680"
+     id="g27">
+    <g
+       id="schematic">
+      <rect
+         class="interior rect"
+         fill="#FFFFFF"
+         height="63.9"
+         stroke="#000000"
+         stroke-linecap="round"
+         stroke-width="0.9"
+         width="42.3"
+         x="14.85"
+         y="14.85"
+         id="rect11" />
+      <line
+         class="pin"
+         fill="none"
+         id="connector9pin"
+         stroke="#787878"
+         stroke-linecap="round"
+         stroke-width="0.699999"
+         x1="57.2499"
+         x2="71.6499"
+         y1="43.2"
+         y2="43.2" />
+      <text
+         class="text"
+         fill="#8c8c8c"
+         font-family="'Droid Sans'"
+         font-size="3.49999"
+         stroke="none"
+         stroke-width="0"
+         text-anchor="end"
+         x="55.8499"
+         y="43.8999"
+         id="text11"
+         style="-inkscape-font-specification:'Droid Sans, Normal';font-family:'Droid Sans';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.49999px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:end;fill:#8c8c8c;stroke:none;stroke-width:0"><tspan
+           sodipodi:role="line"
+           id="tspan29">DAT</tspan></text>
+      <g
+         class="terminal"
+         fill="none"
+         height="0.699999"
+         id="connector9terminal"
+         stroke="none"
+         stroke-width="0"
+         width="0.699999"
+         x="71.6499"
+         y="42.8499" />
+      <line
+         class="pin"
+         fill="none"
+         id="connector8pin"
+         stroke="#787878"
+         stroke-linecap="round"
+         stroke-width="0.699999"
+         x1="57.2499"
+         x2="71.6499"
+         y1="50.4"
+         y2="50.4" />
+      <text
+         class="text"
+         fill="#8c8c8c"
+         font-family="'Droid Sans'"
+         font-size="3.49999"
+         stroke="none"
+         stroke-width="0"
+         text-anchor="end"
+         x="55.8499"
+         y="51.0999"
+         id="text12"
+         style="-inkscape-font-specification:'Droid Sans, Normal';font-family:'Droid Sans';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.49999px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:end;fill:#8c8c8c;stroke:none;stroke-width:0"><tspan
+           sodipodi:role="line"
+           id="tspan30">RST</tspan></text>
+      <g
+         class="terminal"
+         fill="none"
+         height="0.699999"
+         id="connector8terminal"
+         stroke="none"
+         stroke-width="0"
+         width="0.699999"
+         x="71.6499"
+         y="50.0499" />
+      <line
+         class="pin"
+         fill="none"
+         id="connector7"
+         stroke="#787878"
+         stroke-linecap="round"
+         stroke-width="0.699999"
+         x1="0.349999"
+         x2="14.75"
+         y1="43.2"
+         y2="43.2" />
+      <text
+         class="text"
+         fill="#8c8c8c"
+         font-family="'Droid Sans'"
+         font-size="3.49999"
+         stroke="none"
+         stroke-width="0"
+         text-anchor="start"
+         x="16.15"
+         y="43.8999"
+         id="text13"
+         style="-inkscape-font-specification:'Droid Sans, Normal';font-family:'Droid Sans';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.49999px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:start;fill:#8c8c8c;stroke:none;stroke-width:0"><tspan
+           sodipodi:role="line"
+           id="tspan28">CLK</tspan></text>
+      <g
+         class="terminal"
+         fill="none"
+         height="0.699999"
+         id="connector7terminal"
+         stroke="none"
+         stroke-width="0"
+         width="0.699999"
+         x="-0.349999"
+         y="42.8499" />
+      <line
+         class="pin"
+         fill="none"
+         id="connector6"
+         stroke="#787878"
+         stroke-linecap="round"
+         stroke-width="0.699999"
+         x1="36"
+         x2="36"
+         y1="78.8499"
+         y2="93.2499" />
+      <g
+         transform="matrix(1, 0, 0, 1, 36.6999, 77.4499)"
+         id="g17">
+        <g
+           id="g16">
+          <g
+             transform="rotate(270)"
+             id="g15">
+            <g
+               id="g14">
+              <text
+                 class="text"
+                 fill="#8c8c8c"
+                 font-family="'Droid Sans'"
+                 font-size="3.49999"
+                 stroke="none"
+                 stroke-width="0"
+                 text-anchor="start"
+                 x="0"
+                 y="0"
+                 id="text14">GND</text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g
+         class="terminal"
+         fill="none"
+         height="0.699999"
+         id="connector6terminal"
+         stroke="none"
+         stroke-width="0"
+         width="0.699999"
+         x="35.6499"
+         y="93.2499" />
+      <line
+         class="pin"
+         fill="none"
+         id="connector5pin"
+         stroke="#787878"
+         stroke-linecap="round"
+         stroke-width="0.699999"
+         x1="36"
+         x2="36"
+         y1="0.349999"
+         y2="14.75" />
+      <g
+         transform="matrix(1, 0, 0, 1, 36.6999, 16.15)"
+         id="g21">
+        <g
+           id="g20">
+          <g
+             transform="rotate(270)"
+             id="g19">
+            <g
+               id="g18">
+              <text
+                 class="text"
+                 fill="#8c8c8c"
+                 font-family="'Droid Sans'"
+                 font-size="3.49999"
+                 stroke="none"
+                 stroke-width="0"
+                 text-anchor="end"
+                 x="0"
+                 y="0"
+                 id="text17">5V</text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g
+         class="terminal"
+         fill="none"
+         height="0.699999"
+         id="connector5terminal"
+         stroke="none"
+         stroke-width="0"
+         width="0.699999"
+         x="35.6499"
+         y="-0.349999" />
+      <text
+         class="text"
+         fill="#000000"
+         font-family="'Droid Sans'"
+         font-size="4.25001"
+         id="label"
+         stroke="none"
+         stroke-width="0"
+         text-anchor="middle"
+         x="36.4501"
+         y="29.1161">Real</text>
+      <text
+         class="text"
+         fill="#000000"
+         font-family="'Droid Sans'"
+         font-size="4.25001"
+         id="text21"
+         stroke="none"
+         stroke-width="0"
+         text-anchor="middle"
+         x="36.4501"
+         y="33.6495">Time</text>
+      <text
+         class="text"
+         fill="#000000"
+         font-family="'Droid Sans'"
+         font-size="4.25001"
+         id="text22"
+         stroke="none"
+         stroke-width="0"
+         text-anchor="middle"
+         x="36.4501"
+         y="38.183">Clock</text>
+      <text
+         class="text"
+         fill="#000000"
+         font-family="'Droid Sans'"
+         font-size="4.25001"
+         id="text23"
+         stroke="none"
+         stroke-width="0"
+         text-anchor="middle"
+         x="36.4501"
+         y="42.7164">Module</text>
+      <text
+         class="text"
+         fill="#000000"
+         font-family="'Droid Sans'"
+         font-size="4.25001"
+         id="text24"
+         stroke="none"
+         stroke-width="0"
+         text-anchor="middle"
+         x="36.4501"
+         y="47.2499"
+         style="-inkscape-font-specification:'Droid Sans, Normal';font-family:'Droid Sans';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:4.25001px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0"><tspan
+           sodipodi:role="line"
+           id="tspan27">DS1302</tspan></text>
+      <text
+         class="text"
+         fill="#000000"
+         font-family="'Droid Sans'"
+         font-size="4.25001"
+         id="text25"
+         stroke="none"
+         stroke-width="0"
+         text-anchor="middle"
+         x="36.4501"
+         y="51.7836">RTC</text>
+      <text
+         class="text"
+         fill="#000000"
+         font-family="'Droid Sans'"
+         font-size="4.25001"
+         id="text26"
+         stroke="none"
+         stroke-width="0"
+         text-anchor="middle"
+         x="36.4501"
+         y="56.317">Breakout</text>
+      <text
+         class="text"
+         fill="#000000"
+         font-family="'Droid Sans'"
+         font-size="4.25001"
+         id="text27"
+         stroke="none"
+         stroke-width="0"
+         text-anchor="middle"
+         x="36.4501"
+         y="60.8505">Board</text>
+    </g>
+  </g>
+</svg>

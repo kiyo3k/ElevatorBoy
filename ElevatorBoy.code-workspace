@@ -1,0 +1,37 @@
+{
+  "folders": [
+    {
+      "path": "."
+    },
+    {
+      "name": "Pico (W) Remote Workspace",
+      "uri": "pico:"
+    }
+  ],
+  "extensions": {
+    "recommendations": [
+      "ms-python.python",
+      "visualstudioexptteam.vscodeintellicode",
+      "ms-python.vscode-pylance",
+      "paulober.pico-w-go"
+    ]
+  },
+  "settings": {
+    "python.linting.enabled": true, 
+    "python.languageServer": "Pylance",
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.diagnosticSeverityOverrides": {
+      "reportMissingModuleSource": "none"
+    },
+    "micropico.syncFolder": "dist",
+    "micropico.openOnStart": true,
+    "micropico.gcBeforeUpload": true,
+    "micropico.softResetAfterUpload": true,
+    "python.analysis.typeshedPaths": [
+      "~/.micropico-stubs/included"
+    ],
+    "python.analysis.extraPaths": [
+      "~/.micropico-stubs/included"
+    ]
+  }
+}

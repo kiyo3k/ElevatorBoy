@@ -1,0 +1,20 @@
+# KiCadの自動バックアップ・一時ファイル
+*.bak
+*.bck
+*~
+_autosave-*
+*.kicad_prl
+
+# 回路図のERC・基板のDRCレポート
+*.erc
+*.rpt
+
+# 製造用出力（Garberデータなどをプロジェクト内に吐き出す場合）
+# 必要に応じて除外を解除してください
+/gerber/
+/output/
+/Plot/
+.history/
+*-backups/
+fp-info-cache
+~*.lck
