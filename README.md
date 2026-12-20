@@ -3,24 +3,33 @@
 
 〇　開発ボード
 
-　　xiao rp2350
+    xiao rp2350
 
 〇　PCB基板
 
-　　kicadで設計
+    kicadで設計
 
 〇　フレーム
 
-　　曲げ板を切断したものとダイソー１５ｃｍ金具の組み合わせ。
-  　サーボモーターはＭＧ９０を使用。
+    曲げ板を切断したものとダイソー１５ｃｍ金具の組み合わせ。
+    
+    サーボモーターはＭＧ９０を使用。
     サーボモーター固定には自作ブラケットを使用した。
-　　
+    ＰＣＢ固定はシリコンダンパーを使用。
+    
 〇　電源
 
 　　オートパワーオフ機能のないモバイルバッテリーを使用。
   　ダイソーで販売している１０００円のモバイルバッテリーおすすめ。
-　  (https://jpbulk.daisonet.com/products/4984279861806?srsltid=AY6E960iqbZursc-Ng81Mqnf3rbkQ_g5QzAsiwvLyuaz09ZLYHyPPDBR)
+　  (https://jpbulk.daisonet.com/products/4984279861806?srsltid=AY6E960iqbZursc-Ng81Mqnf3rbkQ_g5QzAsiwvLyuaz09ZLYHyPPDBR)　
     裏にマグネットシートを貼っておきエレベーター内壁に貼り付ける。
+
+〇　操作リモコン
+
+    ＯＮとＯＦＦの２ボタンの赤外線リモコンを使用
+    ＮＥＣフォーマットのリモコン、AliExpressで購入してた。
+    
+
 
 
 
