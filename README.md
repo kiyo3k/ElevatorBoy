@@ -43,7 +43,8 @@
 
 ----------------------------------------------------------------------------------------------------------
 ## 参考文献・使用ライブラリ (References)
-Peter Hinch氏作成のirモジュールを使用　感謝
+Peter Hinch氏作成のmicropython?_irモジュールを使用　感謝
+- [micropython_ir](https://github.com/peterhinch/micropython_ir)
 
 ## 作成者 (Author)
 [@kiyo3k](https://github.com)
