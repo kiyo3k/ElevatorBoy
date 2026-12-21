@@ -18,8 +18,8 @@
     サーボモーターはＭＧ９０を使用。
     サーボモーター固定には自作ブラケットを使用した。
     [自作ブラケット](https://github.com/kiyo3k/ElevatorBoy/tree/main/bracket)
-    - [`braket`](tree/main/braket) - 自作の制御モジュール
-- [基板データ](./main/braket/) - KiCadプロジェクトファイル一式
+    - [`braket`](braket) - 自作の制御モジュール
+- [基板データ](.braket/) - KiCadプロジェクトファイル一式
     
     ＰＣＢ固定はシリコンダンパーを使用。
     
