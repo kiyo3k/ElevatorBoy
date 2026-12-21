@@ -23,7 +23,7 @@
 
     オートパワーオフ機能のないモバイルバッテリーを使用。
     ダイソーで販売している１０００円のモバイルバッテリーおすすめ。
-    (https://jpbulk.daisonet.com/products/4984279861806?srsltid=AY6E960iqbZursc-Ng81Mqnf3rbkQ_g5QzAsiwvLyuaz09ZLYHyPPDBR)　
+     [`１０００円のモバイルバッテリー`](https://jpbulk.daisonet.com/products/4984279861806?srsltid=AY6E960iqbZursc-Ng81Mqnf3rbkQ_g5QzAsiwvLyuaz09ZLYHyPPDBR)　
     裏にマグネットシートを貼っておきエレベーター内壁に貼り付ける。
 
 ## **〇　操作リモコン**
@@ -43,7 +43,7 @@
 
 ----------------------------------------------------------------------------------------------------------
 ## 参考文献・使用ライブラリ (References)
-[Peter Hinch氏作成のmicropython?_irモジュールを使用　感謝](https://github.com/peterhinch/micropython_ir)
+[Peter Hinch氏作成のmicropython_irモジュールを使用　感謝](https://github.com/peterhinch/micropython_ir)
 
 ## 作成者 (Author)
 [@kiyo3k](https://github.com)
