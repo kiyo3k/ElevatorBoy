@@ -4,8 +4,7 @@
 倉庫作業員がフォークリフトから降りずにリモコン操作だけでエレベーターを操作できる。<br>
 <br>
 
-<!-- Uploading "261224_044240_sh_chidimeru (4).mp4"... -->
-
+(https://github.com/user-attachments/assets/03983d15-438a-4b3d-b9f8-14d0aa4dcaa2)
 
 
 ## **開発ボード**
